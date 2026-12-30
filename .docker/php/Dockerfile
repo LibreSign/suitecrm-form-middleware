@@ -1,4 +1,4 @@
-FROM php:8.3-fpm
+FROM php:8.6-fpm
 
 # Install PHP extensions and Composer
 ADD https://github.com/mlocati/docker-php-extension-installer/releases/latest/download/install-php-extensions /usr/local/bin/
